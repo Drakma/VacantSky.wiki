@@ -1,4 +1,3 @@
-##  **Included Mods**
 ﻿<ul>
 <li><a href="https://minecraft.curseforge.com/mc-mods/236821">Faithful 1.11 (by xMrVizzy)</a></li>
 <li><a href="https://minecraft.curseforge.com/mc-mods/231821">Dramatic Skys (by thebaum64)</a></li>
